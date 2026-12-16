@@ -1,105 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-    <head>
-        <title>Titol del document</title>
-          <meta charset="utf8">
-    </head>
-    <body>
-        <h1>Titol principal</h1>
-        <h2>Subtitle</h2>
-        <a href="http://inscastellet.cat/" >Link a inscastellet</a>
-        <br>
-         <img id="logo-lloc-web"  class="imatges" src="castellet.jpg" alt="Logo ins castellet"></img>
-        <!-- id identifica un únic element del DOM-->
-        <!-- class identifica tots els elements del tipus que vulguem-->
-        <!-- D'aquesta manera quan faci un canvi a una classe canviaran tots els elements-->
+  <head>
+    <title>Mi página web</title>
+    <meta charset="UTF-8" />
+  </head>
 
+  <body>
+    <!--Ahora tendran identificadores para cuando yo quiera poder usarlos-->
+    <h1 id="titulo">Mi página web</h1>
 
-        <!-- Veiem com es fa una llista Ordenada-->
+    <p id="presentacion">Hola, soy Jordi.</p>
+
+    <p id="estudios">Estoy estudiando DAM.</p>
+
+    <!--Si le pones class cuando modificquemos la classe se modificaran todos-->
+    <p class="estudios">Estoy aprendiendo HTML.</p>
+
+    <p class="estudios">Estoy aprendiendo Java.</p>
+
+    <p class="aficiones">Me gusta el deporte.</p>
+
+    <!--Ademas pueden tener las 2 cosas-->
+    <p id="java" class="estudios">Estoy aprendiendo conceptos.</p>
+
+    <!--Lista desordenada-->
+    <h6>LISTA DESORDENADA</h6>
+    <ul>
+      <li>
+        Lenguajes de programación
         <ul>
-            <li>Element 1</li>
-            <li>Element 2</li>
+          <li>Java</li>
+          <li>Python</li>
         </ul>
-
-
-        <!-- podem anidar una llista dins d'una altra-->
+      </li>
+      <li>
+        Bases de datos
         <ul>
-            <li>Element 1</li>
-            <li>Element 2</li>
-            <ul>
-                <li>Element pepe</li>
-                <li>Element juan</li>
-            </ul>
+          <li>PostgreSQL</li>
+          <li>MySQL</li>
         </ul>
+      </li>
+    </ul>
 
+    <!--Lista ordenada-->
+    <h6>LISTA ORDENADA</h6>
+    <ol>
+      <li>Java</li>
+      <li>Python</li>
+      <li>SQL</li>
+    </ol>
 
-        <!-- si volem una llista ordenada canviem ul Unordered List per ol Ordered List-->
-        <ol>
-            <li>Element 1</li>
-            <li>Element 2</li>
-            <ul>
-                <li>Element pepe</li>
-                <li>Element juan</li>
-            </ul>
-        </ol>
+    <!--Que los href te lleven donde quieras-->
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
 
+    <!--Asi si pulsamos al href con # nos va al identificador-->
+    <a href="#contacto">Ir a contacto</a>
 
-        <!-- si volem que al picar un element sigui un enllaç, molt fàcil -->
-        <!-- Si li piquem va a l'inici de la pàgina perquè no està direccionat només posa #-->
-        <ol>
-            <li><a href="#">Element 1</a></li>
-            <li>Element 2</li>
-            <ul>
-                <li>Element pepe</li>
-                <li>Element juan</li>
-            </ul>
-        </ol>
+    <h1>Mi página web</h1>
 
+    <p>Contenido de mi página web.</p>
 
-        <!-- els enllaços poden ser absoluts o relatius veiem un quadre al final del exercici-->
-        <!-- absolut: http:\\.... -->
-        <!-- relatius: arxiu2.html -->
-        <!-- relatius: ../subcarpeta2/arixu3.html -->
-        <!-- a un punt especial de la pàgina:    -->
-
-
-        <ol>
-            <li><a href="4.html#identificador2">Element 1</a></li>
-            <li>Element 2</li>
-            <ul>
-                <li>Element pepe</li>
-                <li>Element juan</li>
-            </ul>
-        </ol>
-
-
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-            sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-
-       
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-            sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-                sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-            sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-
-       
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-            sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-                sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-   
-        <h2  id="identificador2"> CAPÇALERA 2 </h2>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-                sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-   
-   
-    </body>
+    <h2 id="contacto">Contacto</h2>
+  </body>
 </html>

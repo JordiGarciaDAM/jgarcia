@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <title>Ejercicio 4 - Apuntes HTML</title>
+    <meta charset="UTF-8" />
+  </head>
+
+  <body>
+    <h1>Apuntes de HTML</h1>
+
+    <!-- =========================================
+         1. PÁRRAFOS
+         <p> permite crear párrafos de texto.
+         ========================================= -->
+
+    <p>Hola, soy Jordi.</p>
+    <p>Estoy estudiando DAM.</p>
+
+    <!-- =========================================
+         2. IDENTIFICADORES (id)
+         Identifican un elemento de forma única.
+         No pueden repetirse en el mismo documento.
+         ========================================= -->
+
+    <h2 id="titulo">Identificadores</h2>
+
+    <p id="presentacion">Hola, soy Jordi.</p>
+    <p id="estudios">Estoy estudiando DAM.</p>
+
+    <!-- =========================================
+         3. CLASES (class)
+         Permiten agrupar varios elementos.
+         Pueden repetirse.
+         Con CSS podemos modificar su estilo a la vez.
+         ========================================= -->
+
+    <h2>Clases</h2>
+
+    <p class="estudios">Estoy aprendiendo HTML.</p>
+    <p class="estudios">Estoy aprendiendo Java.</p>
+    <p class="aficiones">Me gusta el deporte.</p>
+
+    <!-- =========================================
+         4. COMBINAR ID Y CLASS
+         Un elemento puede tener ambos atributos.
+         ========================================= -->
+
+    <h2>Identificadores y clases</h2>
+
+    <p id="java" class="estudios">Estoy aprendiendo Java.</p>
+
+    <!-- =========================================
+         5. LISTA DESORDENADA (ul)
+         ul = Unordered List
+         li = List Item
+         Muestra los elementos con viñetas.
+         ========================================= -->
+
+    <h2>Lista desordenada</h2>
+
+    <ul>
+      <li>Java</li>
+      <li>Python</li>
+      <li>SQL</li>
+    </ul>
+
+    <!-- =========================================
+         6. LISTA ORDENADA (ol)
+         ol = Ordered List
+         Muestra los elementos numerados.
+         ========================================= -->
+
+    <h2>Lista ordenada</h2>
+
+    <ol>
+      <li>Java</li>
+      <li>Python</li>
+      <li>SQL</li>
+    </ol>
+
+    <!-- =========================================
+         7. LISTAS ANIDADAS
+         Una lista dentro de otra lista.
+         La lista secundaria va dentro de un <li>.
+         ========================================= -->
+
+    <h2>Listas anidadas</h2>
+
+    <ul>
+      <li>
+        Lenguajes de programación
+        <ul>
+          <li>Java</li>
+          <li>Python</li>
+        </ul>
+      </li>
+
+      <li>
+        Bases de datos
+        <ul>
+          <li>PostgreSQL</li>
+          <li>MySQL</li>
+        </ul>
+      </li>
+    </ul>
+
+    <!-- =========================================
+         8. ENLACES (a)
+         href indica el destino del enlace.
+         Podemos combinar enlaces y listas
+         para crear menús de navegación.
+         ========================================= -->
+
+    <h2>Menú de navegación</h2>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- =========================================
+         9. ENLACES A IDENTIFICADORES (#)
+         Permiten navegar hasta un elemento concreto
+         de la misma página mediante su id.
+         ========================================= -->
+
+    <h2>Enlaces internos</h2>
+
+    <a href="#contacto">Ir a contacto</a>
+
+    <p>Contenido de mi página web.</p>
+
+    <h2 id="contacto">Contacto</h2>
+
+    <a href="#titulo">Volver al apartado de identificadores</a>
+
+    <!-- Un href="#" lleva al inicio de la página -->
+
+    <a href="#">Volver arriba</a>
+
+    <!-- =========================================
+         10. RUTAS ABSOLUTAS Y RELATIVAS
+         Absoluta: dirección completa del recurso.
+         Relativa: desde el documento HTML actual.
+         ./ representa la carpeta actual.
+         ../ permite retroceder una carpeta.
+         ========================================= -->
+
+    <h2>Rutas absolutas y relativas</h2>
+
+    <!-- Ruta absoluta: página web externa -->
+    <a href="https://www.google.com">Google</a>
+
+    <!-- Ruta relativa: misma carpeta -->
+    <a href="./contacto.html">Contacto</a>
+
+    <!-- Ruta relativa: entrar en una carpeta -->
+    <a href="./paginas/contacto.html">Contacto</a>
+
+    <!-- Ruta relativa: retroceder una carpeta -->
+    <a href="../index.html">Volver a inicio</a>
+
+    <!-- Ir a un identificador de otro documento -->
+    <a href="contacto.html#telefono">Ver teléfono</a>
+
+    <!-- =========================================
+         11. IMÁGENES (img)
+         src: ruta de la imagen.
+         alt: descripción alternativa de la imagen.
+         También pueden tener id y class.
+         ========================================= -->
+
+    <h2>Imágenes</h2>
+
+    <img
+      id="logo"
+      class="imagenes"
+      src="./imagenes/logo.jpg"
+      alt="Logo de mi página web"
+    />
+
+    <!-- =========================================
+         12. ESTRUCTURA SEMÁNTICA HTML5
+         Organiza el contenido según su función.
+         CSS se encargará posteriormente del diseño.
+         ========================================= -->
+
+    <!-- HEADER: cabecera -->
+    <header>
+      <h2>Mi página web</h2>
+    </header>
+
+    <!-- NAV: menú de navegación -->
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- MAIN: contenido principal -->
+    <main>
+      <!-- SECTION: sección temática -->
+      <section>
+        <h2>Sobre mí</h2>
+        <p>Estoy estudiando programación.</p>
+      </section>
+
+      <!-- ASIDE: información complementaria -->
+      <aside>
+        <h3>Aficiones</h3>
+        <p>Me gusta el deporte.</p>
+      </aside>
+    </main>
+
+    <!-- DIV: contenedor genérico -->
+    <div>
+      <p>Contenido agrupado.</p>
+    </div>
+
+    <!-- FOOTER: pie de página -->
+    <footer>
+      <p>Copyright 2026 - Jordi Garcia</p>
+    </footer>
+  </body>
+</html>
