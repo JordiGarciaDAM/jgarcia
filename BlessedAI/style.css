@@ -246,26 +246,25 @@ form button {
    PIE DE PÁGINA
    ============================== */
 
+/* Peu de pàgina */
 footer {
-    /* Color de fondo */
     background-color: #1e293b;
-
-    /* Centra el contenido */
     text-align: center;
-
-    /* Espacio interior */
     padding: 2%;
-
-    /* Separación respecto al formulario */
     margin-top: 2%;
 }
 
+/* Icones de les xarxes socials */
 footer img {
-    /* Tamaño de los iconos */
     width: 3%;
-
-    /* Separación entre los iconos */
     margin: 1%;
+    border-radius: 50%;
+    border: none;
+}
+
+/* Eliminem el subratllat dels enllaços */
+footer a {
+    text-decoration: none;
 }
 
 /* ==============================
